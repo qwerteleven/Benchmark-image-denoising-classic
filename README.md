@@ -1,4 +1,4 @@
-# 🖼️ Image Denoising — Comparison of Classical Methods
+# Image Denoising — Comparison of Classical Methods
 
 Research and evaluation project of classic image denoising algorithms applied to real datasets of hotel photographs. State-of-the-art methods are compared in terms of reconstruction quality using industry-standard metrics.
 
@@ -121,28 +121,6 @@ Exploring the effect of sigma noise level on the denoised image (BM3D GPU):
 DCT Denoising consistently outperforms NLM in both metrics on this dataset.
 
 ---
-
-## Project Structure
-
-```
-image-denoising/
-├── scripts/
-│ ├── bm3d.py # Classic BM3D (CPU)
-│ ├── bm3d_gpu.py # BM3D with sigma scanning (GPU)
-│ ├── DCTdenoising.py # DCT Denoising
-│ ├── nlmp.py # Non-Local Means with Patch
-│ ├── evaluate_method.py # Calculation of PSNR and SSIM
-│ ├── data_explorer.py # Visualization of metrics
-│ ├── show_img.py # Visual comparison by image
-│ ├── show_sigma_img.py # Visualization of the sigma effect
-│ └── change_file_extension.py # Format conversion utility
-├── result_metadata/
-│ ├── DCTdenoising.json # PSNR/SSIM results per image
-│ └── nlmp.json
-└── dataset/
-├── radisson/ # Radisson hotel images
-└── anfi/ # Anfi hotel images
-```
 
 ---
 
